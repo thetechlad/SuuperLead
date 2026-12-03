@@ -10,7 +10,6 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] })
 export const metadata: Metadata = {
   title: "LeadDrop - B2B Lead Export Platform",
   description: "Export niche-based B2B leads with credits",
-  generator: "v0.app",
   icons: {
     icon: [
       {
